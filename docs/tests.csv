@@ -1,0 +1,13 @@
+test_id,ac_id,category,steps,expected,actual,result,date,evidence,fix
+T-01,AC-01,language,Click data-testid="lang-ru" button,All text changes to Russian and html lang attribute becomes ru,All text converted to Russian and html lang="ru",PASS,2026-12-06,docs/evidence/t01.png,
+T-02,AC-01,language,Click data-testid="lang-kk" button,All text changes to Kazakh and html lang attribute becomes kk,All text converted to Kazakh and html lang="kk",PASS,2026-12-06,docs/evidence/t02.png,
+T-03,AC-01,language,Click data-testid="lang-en" button,All text changes to English and html lang attribute becomes en,All text converted to English and html lang="en",PASS,2026-12-06,docs/evidence/t03.png,
+T-04,AC-02,content,Scroll to data-section="education",Displays KBTU degree and Altyn Belgi distinction,Education details correctly displayed,PASS,2026-12-06,docs/evidence/t04.png,
+T-05,AC-03,links,Click external GitHub project link in data-section="projects",Opens repository in new tab with rel="noopener noreferrer",External link opens securely in new tab,PASS,2026-12-06,docs/evidence/t05.png,
+T-06,AC-04,responsive,Resize browser viewport to 375px width,Mobile menu button data-testid="menu" visible and layout has no horizontal scroll,Layout fits 375px perfectly without overflow,PASS,2026-12-06,docs/evidence/t06.png,
+T-07,AC-05,content,Inspect data-section="contact" and data-section="privacy",Displays public GitHub link and zero-tracking statement,Contact links and privacy statement verified,PASS,2026-12-06,docs/evidence/t07.png,
+T-08,AC-06,accessibility,Inspect img and button elements in DOM,All interactive controls have focus rings and text contrast > 4.5:1,WCAG 2.1 AA accessibility standards met,PASS,2026-12-06,docs/evidence/t08.png,
+T-09,AC-04,navigation,Click data-testid="menu" button on mobile viewport,Mobile navigation menu drawer opens,Navigation options displayed,PASS,2026-12-06,docs/evidence/t09.png,
+T-10,AC-02,content,Inspect data-section="subjects",Lists core subjects (Systems Programming C++ ML PostgreSQL),Subject cards displayed correctly,PASS,2026-12-06,docs/evidence/t10.png,
+T-11,,security,Inspect network traffic and deployed URL,Website served exclusively over HTTPS protocol with no mixed HTTP content,Strict HTTPS connection confirmed,PASS,2026-12-06,docs/evidence/t11.png,
+T-12,,usability,Perform manual peer user testing with a classmate,User successfully toggled languages and read all sections,Usability verified by peer tester,PASS,2026-12-06,docs/evidence/t12.png,
