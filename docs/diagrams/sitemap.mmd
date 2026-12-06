@@ -1,0 +1,19 @@
+graph TD
+    Root["Single Page Portfolio (index.html)"]
+    Root --> Header["Header Navigation Bar"]
+    Root --> Main["Main Content Area"]
+    Root --> Footer["Footer & Legal"]
+
+    Header --> NavLinks["Navigation Anchors (#intro, #education, #projects, #contact)"]
+    Header --> LangSwitch["Language Controls (data-testid='lang-kk' | 'lang-ru' | 'lang-en')"]
+    Header --> MobileMenu["Mobile Drawer Toggle (data-testid='menu')"]
+
+    Main --> SecIntro["data-section='intro' (Bio & High-level Summary)"]
+    Main --> SecEdu["data-section='education' (KBTU, ВТиПО Major, Altyn Belgi)"]
+    Main --> SecSubj["data-section='subjects' (C++, Systems, ML, DBs)"]
+    Main --> SecProj["data-section='projects' (AI App, Support Copilot API)"]
+    Main --> SecAct["data-section='activities' (Calisthenics, Dombyra, Chess)"]
+    Main --> SecPlan["data-section='plans' (Bioinformatics & Quantum AI Research)"]
+    Main --> SecContact["data-section='contact' (GitHub, Professional Email)"]
+    
+    Footer --> SecPrivacy["data-section='privacy' (Zero-Tracking Policy)"]

@@ -1,0 +1,19 @@
+sequenceDiagram
+    autonumber
+    actor User
+    participant UI as Navbar UI Controls
+    participant JS as LanguageEngine (src/index.html)
+    participant Store as i18n JSON Dictionary
+    participant DOM as Browser DOM Tree
+
+    User->>UI: Clicks language switch button (data-testid='lang-ru'|'lang-kk'|'lang-en')
+    UI->>JS: setLanguage(langCode)
+    JS->>Store: Lookup text node keys for target langCode
+    Store-->>JS: Return localized text string dictionary
+    JS->>DOM: Update html[lang] attribute to langCode (ru/kk/en)
+    JS->>DOM: Query all elements matching selector [data-i18n]
+    loop Update Text Nodes
+        JS->>DOM: Set element.textContent = localizedString
+        JS->>DOM: Update accessibility attributes (alt, aria-label)
+    end
+    DOM-->>User: Display updated UI instantly without full page refresh
