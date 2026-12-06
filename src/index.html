@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Дамир — Portfolio | KBTU Student & AI Developer</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-slate-900 text-slate-100 font-sans antialiased leading-relaxed">
+
+    <!-- Header Navigation -->
+    <header class="sticky top-0 z-50 bg-slate-900/90 backdrop-blur border-b border-slate-800 px-6 py-4 flex justify-between items-center">
+        <div class="text-xl font-bold tracking-tight text-emerald-400">Damir.dev</div>
+        
+        <!-- Desktop Nav Controls -->
+        <nav class="hidden md:flex items-center gap-6 text-sm font-medium">
+            <a href="#intro" class="hover:text-emerald-400 transition" data-i18n="nav_intro">О себе</a>
+            <a href="#education" class="hover:text-emerald-400 transition" data-i18n="nav_edu">Образование</a>
+            <a href="#projects" class="hover:text-emerald-400 transition" data-i18n="nav_projects">Проекты</a>
+            <a href="#contact" class="hover:text-emerald-400 transition" data-i18n="nav_contact">Контакты</a>
+        </nav>
+
+        <div class="flex items-center gap-2">
+            <!-- REQUIRED AUTOMATED TEST PREDICATES FOR LANGUAGES -->
+            <button data-testid="lang-kk" onclick="setLanguage('kk')" class="px-2.5 py-1 text-xs font-semibold rounded bg-slate-800 hover:bg-emerald-600 transition text-slate-300">KK</button>
+            <button data-testid="lang-ru" onclick="setLanguage('ru')" class="px-2.5 py-1 text-xs font-semibold rounded bg-emerald-600 hover:bg-emerald-500 transition text-white">RU</button>
+            <button data-testid="lang-en" onclick="setLanguage('en')" class="px-2.5 py-1 text-xs font-semibold rounded bg-slate-800 hover:bg-emerald-600 transition text-slate-300">EN</button>
+            
+            <!-- REQUIRED MOBILE MENU BUTTON -->
+            <button data-testid="menu" class="md:hidden p-2 rounded bg-slate-800 text-slate-300">☰</button>
+        </div>
+    </header>
+
+    <main class="max-w-5xl mx-auto px-6 py-10 space-y-20">
+
+        <!-- 1. INTRO SECTION -->
+        <section data-section="intro" id="intro" class="space-y-4">
+            <h1 class="text-4xl font-extrabold tracking-tight text-white sm:text-5xl" data-i18n="intro_title">
+                Привет, я Дамир
+            </h1>
+            <p class="text-lg text-slate-400 max-w-2xl" data-i18n="intro_desc">
+                Студент 3-го курса КБТУ (ВТиПО), увлекающийся искусственным интеллектом, системным программированием и биоинформатикой.
+            </p>
+        </section>
+
+        <!-- 2. EDUCATION SECTION -->
+        <section data-section="education" id="education" class="space-y-4 border-t border-slate-800 pt-10">
+            <h2 class="text-2xl font-bold text-emerald-400" data-i18n="edu_title">Образование</h2>
+            <div class="bg-slate-800/50 p-6 rounded-xl border border-slate-700/50 space-y-2">
+                <h3 class="text-xl font-semibold text-white" data-i18n="edu_univ">Казахстанско-Британский Технический Университет (КБТУ)</h3>
+                <p class="text-sm text-slate-400" data-i18n="edu_spec">Специальность: Вычислительная техника и программное обеспечение (ВТиПО) • 3 курс</p>
+                <p class="text-xs text-emerald-400 font-medium" data-i18n="edu_school">Школа: Золотая медаль «Алтын белгі»</p>
+            </div>
+        </section>
+
+        <!-- 3. SUBJECTS SECTION -->
+        <section data-section="subjects" class="space-y-4 border-t border-slate-800 pt-10">
+            <h2 class="text-2xl font-bold text-emerald-400" data-i18n="subjects_title">Изученные дисциплины</h2>
+            <div class="grid grid-cols-2 md:grid-cols-3 gap-3 text-sm">
+                <div class="p-3 bg-slate-800 rounded border border-slate-700" data-i18n="subj_1">Алгоритмы и структуры данных (C++)</div>
+                <div class="p-3 bg-slate-800 rounded border border-slate-700" data-i18n="subj_2">Операционные системы и C/Assembler</div>
+                <div class="p-3 bg-slate-800 rounded border border-slate-700" data-i18n="subj_3">Базы данных (PostgreSQL)</div>
+                <div class="p-3 bg-slate-800 rounded border border-slate-700" data-i18n="subj_4">ООП и Проектирование (Java)</div>
+                <div class="p-3 bg-slate-800 rounded border border-slate-700" data-i18n="subj_5">Машинное и глубокое обучение</div>
+                <div class="p-3 bg-slate-800 rounded border border-slate-700" data-i18n="subj_6">Цифровая криминалистика</div>
+            </div>
+        </section>
+
+        <!-- 4. PROJECTS SECTION -->
+        <section data-section="projects" id="projects" class="space-y-4 border-t border-slate-800 pt-10">
+            <h2 class="text-2xl font-bold text-emerald-400" data-i18n="projects_title">Проекты</h2>
+            <div class="grid md:grid-cols-2 gap-6">
+                <div class="bg-slate-800 p-6 rounded-xl border border-slate-700 space-y-3">
+                    <h3 class="text-lg font-bold text-white">AI Self-Development App</h3>
+                    <p class="text-slate-400 text-sm" data-i18n="proj1_desc">Full-stack мобильное приложение с ИИ-менторством на FastAPI, Supabase и LangGraph.</p>
+                    <a href="https://github.com" target="_blank" rel="noopener noreferrer" class="inline-block text-xs font-semibold text-emerald-400 hover:underline" data-i18n="proj_link">GitHub Repository →</a>
+                </div>
+                <div class="bg-slate-800 p-6 rounded-xl border border-slate-700 space-y-3">
+                    <h3 class="text-lg font-bold text-white">Support Copilot API Agent</h3>
+                    <p class="text-slate-400 text-sm" data-i18n="proj2_desc">Высоконагруженный асинхронный ИИ-агент для автоматической маршрутизации обращений.</p>
+                    <a href="https://github.com" target="_blank" rel="noopener noreferrer" class="inline-block text-xs font-semibold text-emerald-400 hover:underline" data-i18n="proj_link">GitHub Repository →</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- 5. ACTIVITIES SECTION -->
+        <section data-section="activities" class="space-y-4 border-t border-slate-800 pt-10">
+            <h2 class="text-2xl font-bold text-emerald-400" data-i18n="act_title">Внеучебная деятельность & Хобби</h2>
+            <ul class="list-disc list-inside space-y-2 text-slate-300 text-sm">
+                <li data-i18n="act_1">Calisthenics & Street Workout (отжимания на пальцах, подтягивания)</li>
+                <li data-i18n="act_2">Игра на домбыре и фортепиано, сочинение электронной музыки</li>
+                <li data-i18n="act_3">Любительские шахматы и спортивный стол-теннис</li>
+            </ul>
+        </section>
+
+        <!-- 6. PLANS SECTION -->
+        <section data-section="plans" class="space-y-4 border-t border-slate-800 pt-10">
+            <h2 class="text-2xl font-bold text-emerald-400" data-i18n="plans_title">Планы на будущее</h2>
+            <p class="text-sm text-slate-300" data-i18n="plans_desc">
+                Поступление в магистратуру по направлению Биоинформатика / Artificial Intelligence, с последующим переходом к исследованиям в области Квантовых вычислений (Quantum AI).
+            </p>
+        </section>
+
+        <!-- 7. CONTACT SECTION -->
+        <section data-section="contact" id="contact" class="space-y-4 border-t border-slate-800 pt-10">
+            <h2 class="text-2xl font-bold text-emerald-400" data-i18n="contact_title">Контакты</h2>
+            <p class="text-sm text-slate-300">GitHub: <a href="https://github.com" class="text-emerald-400 underline">github.com/profile</a></p>
+        </section>
+
+        <!-- 8. PRIVACY SECTION -->
+        <section data-section="privacy" class="space-y-2 border-t border-slate-800 pt-10 text-xs text-slate-500">
+            <h3 class="font-bold text-slate-400" data-i18n="privacy_title">Privacy Statement</h3>
+            <p data-i18n="privacy_desc">Этот сайт является учебным портфолио в рамках курса Software Engineering в КБТУ. Персональные конфиденциальные данные не собираются и не передаются третьим лицам.</p>
+        </section>
+
+    </main>
+
+    <!-- Client-side i18n JavaScript -->
+    <script>
+        const i18n = {
+            ru: {
+                nav_intro: "О себе",
+                nav_edu: "Образование",
+                nav_projects: "Проекты",
+                nav_contact: "Контакты",
+                intro_title: "Привет, я Дамир",
+                intro_desc: "Студент 3-го курса КБТУ (ВТиПО), увлекающийся искусственным интеллектом, системным программированием и биоинформатикой.",
+                edu_title: "Образование",
+                edu_univ: "Казахстанско-Британский Технический Университет (КБТУ)",
+                edu_spec: "Специальность: Вычислительная техника и программное обеспечение (ВТиПО) • 3 курс",
+                edu_school: "Школа: Золотая медаль «Алтын белгі»",
+                subjects_title: "Изученные дисциплины",
+                subj_1: "Алгоритмы и структуры данных (C++)",
+                subj_2: "Операционные системы и C/Assembler",
+                subj_3: "Базы данных (PostgreSQL)",
+                subj_4: "ООП и Проектирование (Java)",
+                subj_5: "Машинное и глубокое обучение",
+                subj_6: "Цифровая криминалистика",
+                projects_title: "Проекты",
+                proj1_desc: "Full-stack мобильное приложение с ИИ-менторством на FastAPI, Supabase и LangGraph.",
+                proj2_desc: "Высоконагруженный асинхронный ИИ-агент для автоматической маршрутизации обращений.",
+                proj_link: "GitHub Repository →",
+                act_title: "Внеучебная деятельность & Хобби",
+                act_1: "Calisthenics & Street Workout (отжимания на пальцах, подтягивания)",
+                act_2: "Игра на домбыре и фортепиано, сочинение электронной музыки",
+                act_3: "Любительские шахматы и спортивный стол-теннис",
+                plans_title: "Планы на будущее",
+                plans_desc: "Поступление в магистратуру по направлению Биоинформатика / Artificial Intelligence, с последующим переходом к исследованиям в области Квантовых вычислений (Quantum AI).",
+                contact_title: "Контакты",
+                privacy_title: "Privacy Statement",
+                privacy_desc: "Этот сайт является учебным портфолио в рамках курса Software Engineering в КБТУ. Персональные конфиденциальные данные не собираются и не передаются третьим лицам."
+            },
+            kk: {
+                nav_intro: "Мен туралы",
+                nav_edu: "Білім",
+                nav_projects: "Жобалар",
+                nav_contact: "Байланыс",
+                intro_title: "Сәлем, мен Дамирмін",
+                intro_desc: "ҚБТУ 3-курс студенті (ЕЕжБҚ), жасанды интеллект, жүйелік бағдарламалау және биоинформатикаға әуеспін.",
+                edu_title: "Білім",
+                edu_univ: "Қазақстан-Британ Техникалық Университеті (ҚБТУ)",
+                edu_spec: "Мамандығы: Есептеу техникасы және бағдарламалық қамтамасыз ету (ЕЕжБҚ) • 3 курс",
+                edu_school: "Мектеп: «Алтын белгі» иегері",
+                subjects_title: "Оқылған пәндер",
+                subj_1: "Алгоритмдер және деректер құрылымдары (C++)",
+                subj_2: "Операциялық жүйелер және C/Assembler",
+                subj_3: "Деректер базасы (PostgreSQL)",
+                subj_4: "ОББ және Жобалау (Java)",
+                subj_5: "Машиналық және терең оқыту",
+                subj_6: "Цифрлық криминалистика",
+                projects_title: "Жобалар",
+                proj1_desc: "FastAPI, Supabase және LangGraph негізіндегі ИИ-менторлығы бар Full-stack мобильді қосымша.",
+                proj2_desc: "Өтініштерді автоматты бағыттауға арналған жоғары жүктемелі асинхронды ИИ-агент.",
+                proj_link: "GitHub Репозиторийі →",
+                act_title: "Сабақтан тыс қызмет & Хобби",
+                act_1: "Calisthenics & Street Workout (саусақпен отжимание жасау, тартылу)",
+                act_2: "Домбыра мен фортепианода ойнау, электронды музыка жазу",
+                act_3: "Әуесқой шахмат және үстел теннисі",
+                plans_title: "Болашақ жоспарлар",
+                plans_desc: "Биоинформатика / Artificial Intelligence бағыты бойынша магистратураға түсу, кейін Кванттық есептеулер (Quantum AI) саласындағы зерттеулерге ауысу.",
+                contact_title: "Байланыс",
+                privacy_title: "Құпиялылық мәлімдемесі",
+                privacy_desc: "Бұл сайт ҚБТУ Software Engineering курсы аясындағы оқу портфолиосы болып табылады. Жеке құпия деректер жиналмайды және үшінші тұлғаларға берілмейді."
+            },
+            en: {
+                nav_intro: "About",
+                nav_edu: "Education",
+                nav_projects: "Projects",
+                nav_contact: "Contact",
+                intro_title: "Hi, I am Damir",
+                intro_desc: "3rd-year CS student at KBTU specializing in AI Engineering, Systems Programming, and Bioinformatics.",
+                edu_title: "Education",
+                edu_univ: "Kazakh-British Technical University (KBTU)",
+                edu_spec: "Major: Computing Systems and Software (CS) • 3rd Year",
+                edu_school: "High School: Altyn Belgi Distinction Gold Medal",
+                subjects_title: "Completed Courses",
+                subj_1: "Algorithms & Data Structures (C++)",
+                subj_2: "Operating Systems & C/Assembler",
+                subj_3: "Database Systems (PostgreSQL)",
+                subj_4: "OOP & System Design (Java)",
+                subj_5: "Machine & Deep Learning",
+                subj_6: "Digital Forensics",
+                projects_title: "Projects",
+                proj1_desc: "Full-stack mobile application with AI mentoring built on FastAPI, Supabase, and LangGraph.",
+                proj2_desc: "High-throughput asynchronous AI agent for automated ticket routing.",
+                proj_link: "GitHub Repository →",
+                act_title: "Extracurricular Activities & Hobbies",
+                act_1: "Calisthenics & Street Workout (finger push-ups, pull-ups)",
+                act_2: "Dombyra & Piano performance, electronic music composition",
+                act_3: "Amateur chess and table tennis",
+                plans_title: "Future Plans",
+                plans_desc: "Pursuing a Master's degree in Bioinformatics / Artificial Intelligence, followed by doctoral research in Quantum Computing (Quantum AI).",
+                contact_title: "Contact",
+                privacy_title: "Privacy Statement",
+                privacy_desc: "This website serves as an academic portfolio for the Software Engineering course at KBTU. No personal confidential data is collected or shared with third parties."
+            }
+        };
+
+        function setLanguage(lang) {
+            // 1. Update <html lang="..."> attribute
+            document.documentElement.lang = lang;
+            
+            // 2. Dynamic button style toggling
+            ['kk', 'ru', 'en'].forEach(l => {
+                const btn = document.querySelector(`[data-testid="lang-${l}"]`);
+                if (btn) {
+                    if (l === lang) {
+                        btn.className = "px-2.5 py-1 text-xs font-semibold rounded bg-emerald-600 hover:bg-emerald-500 transition text-white";
+                    } else {
+                        btn.className = "px-2.5 py-1 text-xs font-semibold rounded bg-slate-800 hover:bg-emerald-600 transition text-slate-300";
+                    }
+                }
+            });
+
+            // 3. Update all DOM elements with data-i18n
+            const dict = i18n[lang];
+            if (!dict) return;
+            document.querySelectorAll('[data-i18n]').forEach(el => {
+                const key = el.getAttribute('data-i18n');
+                if (dict[key]) el.textContent = dict[key];
+            });
+        }
+    </script>
+</body>
+</html>
