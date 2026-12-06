@@ -1,0 +1,15 @@
+{
+  "student_id": "24B032191",
+  "full_name": "Sapar Damir",
+  "group": "Tue, 16 19",
+  "site_url": "",
+  "repo_url": "https://github.com/DamirSapar/tsis01-24B032191",
+  "release_tag": "v1.0",
+  "vibe_platform": "Gemini",
+  "vibe_project_url": "",
+  "languages": ["kk", "ru", "en"],
+  "has_auth": false,
+  "known_limitations": [
+    "No backend server dependency; relies on lightweight client-side i18n JSON engine for fast static hosting"
+  ]
+}
