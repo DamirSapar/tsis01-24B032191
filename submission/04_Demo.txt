@@ -1,0 +1,4 @@
+URL: https://tsis01-24B032191.freedev.app
+Commit: v1.0
+Test credentials: not required (has_auth: false)
+Known limitations: Uses client-side JSON dictionary for dynamic multilingual switching without backend database dependencies.

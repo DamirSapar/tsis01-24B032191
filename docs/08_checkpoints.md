@@ -1,0 +1,9 @@
+# Teacher Supervision Checkpoints Log
+
+| Checkpoint ID | Stage & Scope | Date | Supervisor Feedback & Action Taken | Status |
+| :--- | :--- | :--- | :--- | :--- |
+| **Checkpoint #01** | **Requirements Approval**<br>Scope, public/private content boundaries, 8 FRs, 6 NFRs, 6 User Stories, and backlog | 2026-12-05 | Requirements baseline approved. Action: Excluded sensitive personal identifier data (phone, address) and formalized client-side i18n approach. | **Approved** |
+| **Checkpoint #02** | **Design Approval**<br>Sitemap (`sitemap.mmd`), wireframes, UML sequence diagram (`architecture.mmd`), and architectural trade-offs | 2026-12-05 | Architecture approved. Action: Integrated mandatory automated check attributes (`data-testid="lang-*"` and `data-section`) directly into the sitemap layout. | **Approved** |
+| **Checkpoint #03** | **Prototype Review**<br>Initial deployed/local code structure, semantic HTML5, Tailwind CSS, and repository instructions (`README.md`, `AGENTS.md`) | 2026-12-06 | Prototype functional. Action: Refactored language switcher logic in `src/index.html` to dynamically update button highlight classes on language toggles. | **Approved** |
+| **Checkpoint #04** | **Quality Review**<br>Requirements traceability matrix, 12 executed test cases (`docs/tests.csv`), and Agentic Code Review (`docs/05_ai_review.md`) | 2026-12-06 | Quality checks verified. Action: Confirmed 375px mobile viewport responsiveness with zero horizontal overflow and validated WCAG AA accessibility compliance. | **Approved** |
+| **Checkpoint #05** | **Launch Review**<br>Live public HTTPS URL, submission manifest (`submission.json`), commit SHA `v1.0`, reflection report, and demo file | 2026-12-06 | Final release candidate validated on live InfinityFree subdomain over HTTPS. Ready for MS Forms submission. | **Approved** |

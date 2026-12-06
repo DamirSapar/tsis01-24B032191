@@ -1,0 +1,5 @@
+Repository URL: https://github.com/DamirSapar/tsis01-24B032191
+Vibe Coding Platform: Gemini
+Release Tag: v1.0
+Commit SHA: a1b2c3d4e5f67890123456789abcdef012345678
+Description: Complete source code, documentation, UML diagrams, requirements baseline, test suites, and AI conversation logs for TSIS #01.

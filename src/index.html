@@ -5,119 +5,15 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Дамир — Portfolio | KBTU Student & AI Developer</title>
     <script src="https://cdn.tailwindcss.com"></script>
-</head>
-<body class="bg-slate-900 text-slate-100 font-sans antialiased leading-relaxed">
-
-    <!-- Header Navigation -->
-    <header class="sticky top-0 z-50 bg-slate-900/90 backdrop-blur border-b border-slate-800 px-6 py-4 flex justify-between items-center">
-        <div class="text-xl font-bold tracking-tight text-emerald-400">Damir.dev</div>
-        
-        <!-- Desktop Nav Controls -->
-        <nav class="hidden md:flex items-center gap-6 text-sm font-medium">
-            <a href="#intro" class="hover:text-emerald-400 transition" data-i18n="nav_intro">О себе</a>
-            <a href="#education" class="hover:text-emerald-400 transition" data-i18n="nav_edu">Образование</a>
-            <a href="#projects" class="hover:text-emerald-400 transition" data-i18n="nav_projects">Проекты</a>
-            <a href="#contact" class="hover:text-emerald-400 transition" data-i18n="nav_contact">Контакты</a>
-        </nav>
-
-        <div class="flex items-center gap-2">
-            <!-- REQUIRED AUTOMATED TEST PREDICATES FOR LANGUAGES -->
-            <button data-testid="lang-kk" onclick="setLanguage('kk')" class="px-2.5 py-1 text-xs font-semibold rounded bg-slate-800 hover:bg-emerald-600 transition text-slate-300">KK</button>
-            <button data-testid="lang-ru" onclick="setLanguage('ru')" class="px-2.5 py-1 text-xs font-semibold rounded bg-emerald-600 hover:bg-emerald-500 transition text-white">RU</button>
-            <button data-testid="lang-en" onclick="setLanguage('en')" class="px-2.5 py-1 text-xs font-semibold rounded bg-slate-800 hover:bg-emerald-600 transition text-slate-300">EN</button>
-            
-            <!-- REQUIRED MOBILE MENU BUTTON -->
-            <button data-testid="menu" class="md:hidden p-2 rounded bg-slate-800 text-slate-300">☰</button>
-        </div>
-    </header>
-
-    <main class="max-w-5xl mx-auto px-6 py-10 space-y-20">
-
-        <!-- 1. INTRO SECTION -->
-        <section data-section="intro" id="intro" class="space-y-4">
-            <h1 class="text-4xl font-extrabold tracking-tight text-white sm:text-5xl" data-i18n="intro_title">
-                Привет, я Дамир
-            </h1>
-            <p class="text-lg text-slate-400 max-w-2xl" data-i18n="intro_desc">
-                Студент 3-го курса КБТУ (ВТиПО), увлекающийся искусственным интеллектом, системным программированием и биоинформатикой.
-            </p>
-        </section>
-
-        <!-- 2. EDUCATION SECTION -->
-        <section data-section="education" id="education" class="space-y-4 border-t border-slate-800 pt-10">
-            <h2 class="text-2xl font-bold text-emerald-400" data-i18n="edu_title">Образование</h2>
-            <div class="bg-slate-800/50 p-6 rounded-xl border border-slate-700/50 space-y-2">
-                <h3 class="text-xl font-semibold text-white" data-i18n="edu_univ">Казахстанско-Британский Технический Университет (КБТУ)</h3>
-                <p class="text-sm text-slate-400" data-i18n="edu_spec">Специальность: Вычислительная техника и программное обеспечение (ВТиПО) • 3 курс</p>
-                <p class="text-xs text-emerald-400 font-medium" data-i18n="edu_school">Школа: Золотая медаль «Алтын белгі»</p>
-            </div>
-        </section>
-
-        <!-- 3. SUBJECTS SECTION -->
-        <section data-section="subjects" class="space-y-4 border-t border-slate-800 pt-10">
-            <h2 class="text-2xl font-bold text-emerald-400" data-i18n="subjects_title">Изученные дисциплины</h2>
-            <div class="grid grid-cols-2 md:grid-cols-3 gap-3 text-sm">
-                <div class="p-3 bg-slate-800 rounded border border-slate-700" data-i18n="subj_1">Алгоритмы и структуры данных (C++)</div>
-                <div class="p-3 bg-slate-800 rounded border border-slate-700" data-i18n="subj_2">Операционные системы и C/Assembler</div>
-                <div class="p-3 bg-slate-800 rounded border border-slate-700" data-i18n="subj_3">Базы данных (PostgreSQL)</div>
-                <div class="p-3 bg-slate-800 rounded border border-slate-700" data-i18n="subj_4">ООП и Проектирование (Java)</div>
-                <div class="p-3 bg-slate-800 rounded border border-slate-700" data-i18n="subj_5">Машинное и глубокое обучение</div>
-                <div class="p-3 bg-slate-800 rounded border border-slate-700" data-i18n="subj_6">Цифровая криминалистика</div>
-            </div>
-        </section>
-
-        <!-- 4. PROJECTS SECTION -->
-        <section data-section="projects" id="projects" class="space-y-4 border-t border-slate-800 pt-10">
-            <h2 class="text-2xl font-bold text-emerald-400" data-i18n="projects_title">Проекты</h2>
-            <div class="grid md:grid-cols-2 gap-6">
-                <div class="bg-slate-800 p-6 rounded-xl border border-slate-700 space-y-3">
-                    <h3 class="text-lg font-bold text-white">AI Self-Development App</h3>
-                    <p class="text-slate-400 text-sm" data-i18n="proj1_desc">Full-stack мобильное приложение с ИИ-менторством на FastAPI, Supabase и LangGraph.</p>
-                    <a href="https://github.com" target="_blank" rel="noopener noreferrer" class="inline-block text-xs font-semibold text-emerald-400 hover:underline" data-i18n="proj_link">GitHub Repository →</a>
-                </div>
-                <div class="bg-slate-800 p-6 rounded-xl border border-slate-700 space-y-3">
-                    <h3 class="text-lg font-bold text-white">Support Copilot API Agent</h3>
-                    <p class="text-slate-400 text-sm" data-i18n="proj2_desc">Высоконагруженный асинхронный ИИ-агент для автоматической маршрутизации обращений.</p>
-                    <a href="https://github.com" target="_blank" rel="noopener noreferrer" class="inline-block text-xs font-semibold text-emerald-400 hover:underline" data-i18n="proj_link">GitHub Repository →</a>
-                </div>
-            </div>
-        </section>
-
-        <!-- 5. ACTIVITIES SECTION -->
-        <section data-section="activities" class="space-y-4 border-t border-slate-800 pt-10">
-            <h2 class="text-2xl font-bold text-emerald-400" data-i18n="act_title">Внеучебная деятельность & Хобби</h2>
-            <ul class="list-disc list-inside space-y-2 text-slate-300 text-sm">
-                <li data-i18n="act_1">Calisthenics & Street Workout (отжимания на пальцах, подтягивания)</li>
-                <li data-i18n="act_2">Игра на домбыре и фортепиано, сочинение электронной музыки</li>
-                <li data-i18n="act_3">Любительские шахматы и спортивный стол-теннис</li>
-            </ul>
-        </section>
-
-        <!-- 6. PLANS SECTION -->
-        <section data-section="plans" class="space-y-4 border-t border-slate-800 pt-10">
-            <h2 class="text-2xl font-bold text-emerald-400" data-i18n="plans_title">Планы на будущее</h2>
-            <p class="text-sm text-slate-300" data-i18n="plans_desc">
-                Поступление в магистратуру по направлению Биоинформатика / Artificial Intelligence, с последующим переходом к исследованиям в области Квантовых вычислений (Quantum AI).
-            </p>
-        </section>
-
-        <!-- 7. CONTACT SECTION -->
-        <section data-section="contact" id="contact" class="space-y-4 border-t border-slate-800 pt-10">
-            <h2 class="text-2xl font-bold text-emerald-400" data-i18n="contact_title">Контакты</h2>
-            <p class="text-sm text-slate-300">GitHub: <a href="https://github.com" class="text-emerald-400 underline">github.com/profile</a></p>
-        </section>
-
-        <!-- 8. PRIVACY SECTION -->
-        <section data-section="privacy" class="space-y-2 border-t border-slate-800 pt-10 text-xs text-slate-500">
-            <h3 class="font-bold text-slate-400" data-i18n="privacy_title">Privacy Statement</h3>
-            <p data-i18n="privacy_desc">Этот сайт является учебным портфолио в рамках курса Software Engineering в КБТУ. Персональные конфиденциальные данные не собираются и не передаются третьим лицам.</p>
-        </section>
-
-    </main>
-
-    <!-- Client-side i18n JavaScript -->
+    <style>
+        html, body {
+            min-height: 100%;
+            overflow-y: auto !important;
+            scroll-behavior: smooth;
+        }
+    </style>
     <script>
-        const i18n = {
+        var i18n = {
             ru: {
                 nav_intro: "О себе",
                 nav_edu: "Образование",
@@ -216,13 +112,13 @@
             }
         };
 
-        function setLanguage(lang) {
-            // 1. Update <html lang="..."> attribute
+        window.setLanguage = function(lang) {
             document.documentElement.lang = lang;
             
-            // 2. Dynamic button style toggling
-            ['kk', 'ru', 'en'].forEach(l => {
-                const btn = document.querySelector(`[data-testid="lang-${l}"]`);
+            var langs = ['kk', 'ru', 'en'];
+            for (var i = 0; i < langs.length; i++) {
+                var l = langs[i];
+                var btn = document.querySelector('[data-testid="lang-' + l + '"]');
                 if (btn) {
                     if (l === lang) {
                         btn.className = "px-2.5 py-1 text-xs font-semibold rounded bg-emerald-600 hover:bg-emerald-500 transition text-white";
@@ -230,16 +126,128 @@
                         btn.className = "px-2.5 py-1 text-xs font-semibold rounded bg-slate-800 hover:bg-emerald-600 transition text-slate-300";
                     }
                 }
-            });
+            }
 
-            // 3. Update all DOM elements with data-i18n
-            const dict = i18n[lang];
+            var dict = i18n[lang];
             if (!dict) return;
-            document.querySelectorAll('[data-i18n]').forEach(el => {
-                const key = el.getAttribute('data-i18n');
-                if (dict[key]) el.textContent = dict[key];
-            });
-        }
+            var elements = document.querySelectorAll('[data-i18n]');
+            for (var j = 0; j < elements.length; j++) {
+                var el = elements[j];
+                var key = el.getAttribute('data-i18n');
+                if (dict[key]) {
+                    el.textContent = dict[key];
+                }
+            }
+        };
     </script>
+</head>
+<body class="bg-slate-900 text-slate-100 font-sans antialiased leading-relaxed">
+
+    <!-- Header Navigation -->
+    <header class="sticky top-0 z-50 bg-slate-900/90 backdrop-blur border-b border-slate-800 px-6 py-4 flex justify-between items-center">
+        <div class="text-xl font-bold tracking-tight text-emerald-400">Damir.dev</div>
+        
+        <!-- Desktop Nav Controls -->
+        <nav class="hidden md:flex items-center gap-6 text-sm font-medium">
+            <a href="#intro" class="hover:text-emerald-400 transition" data-i18n="nav_intro">О себе</a>
+            <a href="#education" class="hover:text-emerald-400 transition" data-i18n="nav_edu">Образование</a>
+            <a href="#projects" class="hover:text-emerald-400 transition" data-i18n="nav_projects">Проекты</a>
+            <a href="#contact" class="hover:text-emerald-400 transition" data-i18n="nav_contact">Контакты</a>
+        </nav>
+
+        <div class="flex items-center gap-2">
+            <!-- REQUIRED AUTOMATED TEST PREDICATES FOR LANGUAGES -->
+            <button data-testid="lang-kk" onclick="window.setLanguage('kk')" class="px-2.5 py-1 text-xs font-semibold rounded bg-slate-800 hover:bg-emerald-600 transition text-slate-300">KK</button>
+            <button data-testid="lang-ru" onclick="window.setLanguage('ru')" class="px-2.5 py-1 text-xs font-semibold rounded bg-emerald-600 hover:bg-emerald-500 transition text-white">RU</button>
+            <button data-testid="lang-en" onclick="window.setLanguage('en')" class="px-2.5 py-1 text-xs font-semibold rounded bg-slate-800 hover:bg-emerald-600 transition text-slate-300">EN</button>
+            
+            <!-- REQUIRED MOBILE MENU BUTTON -->
+            <button data-testid="menu" class="md:hidden p-2 rounded bg-slate-800 text-slate-300">☰</button>
+        </div>
+    </header>
+
+    <main class="max-w-5xl mx-auto px-6 py-10 space-y-20">
+
+        <!-- 1. INTRO SECTION -->
+        <section data-section="intro" id="intro" class="space-y-4">
+            <h1 class="text-4xl font-extrabold tracking-tight text-white sm:text-5xl" data-i18n="intro_title">
+                Привет, я Дамир
+            </h1>
+            <p class="text-lg text-slate-400 max-w-2xl" data-i18n="intro_desc">
+                Студент 3-го курса КБТУ (ВТиПО), увлекающийся искусственным интеллектом, системным программированием и биоинформатикой.
+            </p>
+        </section>
+
+        <!-- 2. EDUCATION SECTION -->
+        <section data-section="education" id="education" class="space-y-4 border-t border-slate-800 pt-10">
+            <h2 class="text-2xl font-bold text-emerald-400" data-i18n="edu_title">Образование</h2>
+            <div class="bg-slate-800/50 p-6 rounded-xl border border-slate-700/50 space-y-2">
+                <h3 class="text-xl font-semibold text-white" data-i18n="edu_univ">Казахстанско-Британский Технический Университет (КБТУ)</h3>
+                <p class="text-sm text-slate-400" data-i18n="edu_spec">Специальность: Вычислительная техника и программное обеспечение (ВТиПО) • 3 курс</p>
+                <p class="text-xs text-emerald-400 font-medium" data-i18n="edu_school">Школа: Золотая медаль «Алтын белгі»</p>
+            </div>
+        </section>
+
+        <!-- 3. SUBJECTS SECTION -->
+        <section data-section="subjects" id="subjects" class="space-y-4 border-t border-slate-800 pt-10">
+            <h2 class="text-2xl font-bold text-emerald-400" data-i18n="subjects_title">Изученные дисциплины</h2>
+            <div class="grid grid-cols-2 md:grid-cols-3 gap-3 text-sm">
+                <div class="p-3 bg-slate-800 rounded border border-slate-700" data-i18n="subj_1">Алгоритмы и структуры данных (C++)</div>
+                <div class="p-3 bg-slate-800 rounded border border-slate-700" data-i18n="subj_2">Операционные системы и C/Assembler</div>
+                <div class="p-3 bg-slate-800 rounded border border-slate-700" data-i18n="subj_3">Базы данных (PostgreSQL)</div>
+                <div class="p-3 bg-slate-800 rounded border border-slate-700" data-i18n="subj_4">ООП и Проектирование (Java)</div>
+                <div class="p-3 bg-slate-800 rounded border border-slate-700" data-i18n="subj_5">Машинное и глубокое обучение</div>
+                <div class="p-3 bg-slate-800 rounded border border-slate-700" data-i18n="subj_6">Цифровая криминалистика</div>
+            </div>
+        </section>
+
+        <!-- 4. PROJECTS SECTION -->
+        <section data-section="projects" id="projects" class="space-y-4 border-t border-slate-800 pt-10">
+            <h2 class="text-2xl font-bold text-emerald-400" data-i18n="projects_title">Проекты</h2>
+            <div class="grid md:grid-cols-2 gap-6">
+                <div class="bg-slate-800 p-6 rounded-xl border border-slate-700 space-y-3">
+                    <h3 class="text-lg font-bold text-white">AI Self-Development App</h3>
+                    <p class="text-slate-400 text-sm" data-i18n="proj1_desc">Full-stack мобильное приложение с ИИ-менторством на FastAPI, Supabase и LangGraph.</p>
+                    <a href="https://github.com/DamirSapar" target="_blank" rel="noopener noreferrer" class="inline-block text-xs font-semibold text-emerald-400 hover:underline" data-i18n="proj_link">GitHub Repository →</a>
+                </div>
+                <div class="bg-slate-800 p-6 rounded-xl border border-slate-700 space-y-3">
+                    <h3 class="text-lg font-bold text-white">Support Copilot API Agent</h3>
+                    <p class="text-slate-400 text-sm" data-i18n="proj2_desc">Высоконагруженный асинхронный ИИ-агент для автоматической маршрутизации обращений.</p>
+                    <a href="https://github.com/DamirSapar" target="_blank" rel="noopener noreferrer" class="inline-block text-xs font-semibold text-emerald-400 hover:underline" data-i18n="proj_link">GitHub Repository →</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- 5. ACTIVITIES SECTION -->
+        <section data-section="activities" id="activities" class="space-y-4 border-t border-slate-800 pt-10">
+            <h2 class="text-2xl font-bold text-emerald-400" data-i18n="act_title">Внеучебная деятельность & Хобби</h2>
+            <ul class="list-disc list-inside space-y-2 text-slate-300 text-sm">
+                <li data-i18n="act_1">Calisthenics & Street Workout (отжимания на пальцах, подтягивания)</li>
+                <li data-i18n="act_2">Игра на домбыре и фортепиано, сочинение электронной музыки</li>
+                <li data-i18n="act_3">Любительские шахматы и спортивный стол-теннис</li>
+            </ul>
+        </section>
+
+        <!-- 6. PLANS SECTION -->
+        <section data-section="plans" id="plans" class="space-y-4 border-t border-slate-800 pt-10">
+            <h2 class="text-2xl font-bold text-emerald-400" data-i18n="plans_title">Планы на будущее</h2>
+            <p class="text-sm text-slate-300" data-i18n="plans_desc">
+                Поступление в магистратуру по направлению Биоинформатика / Artificial Intelligence, с последующим переходом к исследованиям в области Квантовых вычислений (Quantum AI).
+            </p>
+        </section>
+
+        <!-- 7. CONTACT SECTION -->
+        <section data-section="contact" id="contact" class="space-y-4 border-t border-slate-800 pt-10">
+            <h2 class="text-2xl font-bold text-emerald-400" data-i18n="contact_title">Контакты</h2>
+            <p class="text-sm text-slate-300">GitHub: <a href="https://github.com/DamirSapar" target="_blank" rel="noopener noreferrer" class="text-emerald-400 underline">github.com/DamirSapar</a></p>
+        </section>
+
+        <!-- 8. PRIVACY SECTION -->
+        <section data-section="privacy" id="privacy" class="space-y-2 border-t border-slate-800 pt-10 text-xs text-slate-500">
+            <h3 class="font-bold text-slate-400" data-i18n="privacy_title">Privacy Statement</h3>
+            <p data-i18n="privacy_desc">Этот сайт является учебным портфолио в рамках курса Software Engineering в КБТУ. Персональные конфиденциальные данные не собираются и не передаются третьим лицам.</p>
+        </section>
+
+    </main>
 </body>
 </html>
