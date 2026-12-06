@@ -32,7 +32,7 @@ tsis01-/
 
 ## Commands & Local Development
 No build step or server environment required.
-1. Clone repository: `git clone https://github.com/username/tsis01-<StudentID>.git`
+1. Clone repository: `git clone https://github.com/DamirSapar/tsis01-24B032191.git`
 2. Open `src/index.html` directly in any modern browser.
 3. Test language toggles and responsive breakpoints using DevTools (375px+).
 

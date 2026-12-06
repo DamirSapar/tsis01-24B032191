@@ -1,0 +1,27 @@
+id,type,parent,text,priority,iteration
+FR-01,FR,,Visitor can switch language on every main page (KK/RU/EN),high,1
+US-01,US,FR-01,As a visitor I want to read all portfolio content in Russian,high,1
+AC-01,AC,US-01,"Given the home page, When I click RU, Then all text switches to Russian and html lang attribute becomes ru",high,1
+FR-02,FR,,System displays education details including KBTU and major,high,1
+US-02,US,FR-02,As a reviewer I want to see university degree and high school honors,high,1
+AC-02,AC,US-02,"Given the education section, When rendered, Then KBTU CSS/ВТиПО major and Altyn Belgi are displayed",high,1
+FR-03,FR,,System presents software engineering project cards with safe external links,high,1
+US-03,US,FR-03,As a visitor I want to review candidate's AI and backend projects,high,1
+AC-03,AC,US-03,"Given the projects section, When clicking GitHub links, Then it opens in new tab with rel noopener",high,1
+FR-04,FR,,System presents completed academic subjects and technical skills,medium,1
+US-04,US,FR-04,As a recruiter I want to inspect technical stack badges (C++ Python PostgreSQL),medium,1
+AC-04,AC,US-04,"Given skills section, When viewed, Then core tools and completed courses are listed",medium,1
+FR-05,FR,,System showcases extracurricular interests and calisthenics/music hobbies,medium,2
+US-05,US,FR-05,As a peer I want to view extracurricular activities and hobbies,medium,2
+AC-05,AC,US-05,"Given activities section, When viewed, Then Street Workout Dombyra and Chess entries appear",medium,2
+FR-06,FR,,System outlines future research goals in AI and Bioinformatics,medium,2
+US-06,US,FR-06,As a academic supervisor I want to see candidate's future study goals,medium,2
+AC-06,AC,US-06,"Given plans section, When viewed, Then Bioinformatics and AI research aspirations are detailed",medium,2
+FR-07,FR,,System provides safe contact links and explicit privacy disclaimer,high,1
+FR-08,FR,,System provides light and dark visual theme selector,low,2
+NFR-01,NFR,,Layout adapts fluidly on mobile viewports down to 375px without horizontal scrolling,high,1
+NFR-02,NFR,,Page achieves WCAG 2.1 AA accessibility with alt text on all images,high,1
+NFR-03,NFR,,Initial Page Load performance under 1.2s via lightweight HTML5 and Tailwind CSS,high,1
+NFR-04,NFR,,Deploys exclusively via HTTPS on free InfinityFree subdomain,high,2
+NFR-05,NFR,,Language switching updates DOM within 50ms without full page reloads,high,1
+NFR-06,NFR,,Separation of concerns between markup CSS and i18n JSON strings,medium,1
